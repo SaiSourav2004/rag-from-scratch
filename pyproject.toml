@@ -1,7 +1,7 @@
 [project]
 name = "rag-from-scratch"
 version = "0.1.0"
-description = "Add your description here"
+description = "Ask questions about local text using keyword retrieval and Gemini."
 readme = "README.md"
 authors = [
     { name = "SaiSourav2004" }
