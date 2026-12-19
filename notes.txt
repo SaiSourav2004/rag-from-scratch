@@ -1,0 +1,5 @@
+The STM32F401RE is a microcontroller built by STMicroelectronics using an ARM Cortex-M4 core running at up to 84 MHz. It includes 512 KB of Flash memory, 96 KB of SRAM, and 50 fast GPIO pins. Its operating voltage ranges from 1.7 V to 3.6 V, and it supports UART, SPI, I2C, and USB communication interfaces.
+
+The STM32F103C8 is a budget microcontroller from STMicroelectronics based on an ARM Cortex-M3 core with a maximum frequency of 72 MHz. It provides 64 KB of Flash memory, 20 KB of SRAM, and 37 GPIO pins. It operates between 2.0 V and 3.6 V and supports CAN, USB, SPI, and I2C interfaces, but lacks built-in Wi-Fi.
+
+The ESP32-S3 is a dual-core Xtensa LX7 SoC from Espressif Systems running up to 240 MHz with 512 KB of internal SRAM and 45 programmable GPIOs. It operates from 3.0 V to 3.6 V and features integrated 2.4 GHz Wi-Fi and Bluetooth 5 LE. For battery-powered sensors, it supports an ultra-low-power deep sleep mode consuming only 7 microamps.
